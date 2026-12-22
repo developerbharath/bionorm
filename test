@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Design System &amp; Component Guide</title>
+  <style>
+    *, *::before, *::after {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    
+  </style>
+</head>
+<body>
+  <div style="width: 100%; background: white; padding: 0 16px; border-bottom: 1px solid #E2E5E7;">
+    <div style="display: flex; justify-content: space-between; padding: 12px 0">
+      <img src="logo.svg" alt="">
+      <img src="HamburgerMenu.svg" alt="">
+    </div>
+  </div>
+<script src="code.js"></script>
+<script src="slider.js"></script>
+</body>
+</html>
